@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <!-- PASO 1: Configuración básica -->
+    <meta charset="UTF-8">
+    <title>Mi Página Web </title>
+    <!-- PASO 2: Conectar CSS -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <!-- PASO 3: Encabezado -->
+    <header>
+        <h1 class="text-center">Mi Página Web</h1>
+    </header>
+    <!-- PASO 4: Menú de navegación -->
+    <nav class="nav align-items-center">
+        <!-- IMPORTANTE:
+             onclick llama a una función de JavaScript -->
+        <a class="nav-link" onclick="mostrarSeccion('inicio')">Inicio</a>
+        <a class="nav-link" onclick="mostrarSeccion('sobreMi')">Sobre mí</a>
+        <a class="nav-link" onclick="mostrarSeccion('contacto')">Contacto</a>
+    </nav>
+    <!-- PASO 5: Contenido principal -->
+    <main>
+        <!-- SECCIÓN 1: INICIO -->
+        <!-- class="active" hace que esta se vea al inicio -->
+        <section id="inicio" class="active">
+            <div class="hero-section">
+                <h2 class="hero-title">¡Bienvenido !</h2>
+                <p class="hero-subtitle">
+                    Este es un texto de ejemplo para la página web.
+                </p>
+                <img class="hero-img" src="imagen.jpg" alt="Imagen de Bienvenida">
+
+            </div>
+        </section>
+        <!-- SECCIÓN 2: SOBRE MÍ -->
+        <section id="sobreMi" class="p-3">
+            <div class="about-card">
+                <div class="about-text">
+                    <h2>About Me</h2>
+                    <p>
+                        Hello! I am a passionate Systems Engineer dedicated to crafting robust software solutions. With
+                        a
+                        strong background in software architecture and modern web technologies, I specialize in
+                        designing
+                        scalable applications, optimizing systems, and delivering seamless user experiences. I thrive on
+                        solving complex technical challenges and continuously exploring new tech stacks to build the
+                        digital
+                        future.
+                    </p>
+                </div>
+                <img class="about-image" src="IngenieroEnSistemas.jpg" alt="Systems Engineer Profile">
+            </div>
+        </section>
+        <!-- SECCIÓN 3: CONTACTO -->
+        <section id="contacto">
+            <div class="text-center">
+                <h2>Contacto</h2>
+            </div>
+            <!-- Formulario -->
+            <div class="flex-row justify-content-center">
+                <div class="text-center">
+                    <img class="img-center border-radius-15" src="IngenieroEnSistemas.jpg" alt="Mi imagen">
+                </div>
+                <div class="form-container m-5">
+                    <form class="flex-column" onsubmit="enviarFormulario(event)">
+                        <label class="input-label">Nombre:</label>
+                        <input class="input-md" type="text" id="nombre" required>
+
+                        <label class="input-label">Correo:</label>
+                        <input class="input-md" type="email" required>
+
+                        <label class="input-label">Mensaje:</label>
+                        <textarea class="text-area-md" rows="4" cols="50" required></textarea>
+
+                        <button class="button-md" type="submit">Enviar</button>
+                    </form>
+                </div>
+
+            </div>
+            <!-- Mensaje -->
+            <p id="mensajeEnviado"></p>
+        </section>
+        <!-- BARRA LATERAL -->
+        <aside>
+            <h2 class="text-center">Información</h2>
+            <p class="text-center">Ingeniería en Sistemas</p>
+            <p class="text-center">Temas del curso:</p>
+            <ul class="course-list">
+                <li>Fundamentos de Computación</li>
+                <li>Lógica de Programación</li>
+                <li>Estructuras de Datos y Algoritmos</li>
+                <li>Arquitectura de Computadoras</li>
+                <li>Bases de Datos Relacionales</li>
+                <li>Sistemas Operativos Básico</li>
+                <li>Redes y Comunicaciones</li>
+                <li>Ingeniería de Software</li>
+            </ul>
+        </aside>
+    </main>
+    <!-- PIE -->
+    <footer>
+        <p>© 2026 Mi Página Web</p>
+    </footer>
+    <!-- PASO FINAL: Conectar JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
